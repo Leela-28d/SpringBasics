@@ -36,5 +36,4 @@ public class First {
         return "My Favourite color is "+col;
     }
 
-
 }
